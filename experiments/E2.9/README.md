@@ -1,0 +1,3 @@
+# E2.9 — baseline extensionnelle
+Run `python smt.py` (Python 3, Linux libz3.so.4). No Python Z3 package needed.
+Compare E2.6 guided BFS with independent concrete crash-schedule replay and Z3 enumeration of allowed candidate indices. This is an extensional encoding, NOT symbolic synthesis of instruction semantics. Replay precomputes admissibility; Z3 only enumerates the resulting finite set. Timing includes encoding separately, excludes candidate generation for both. One run, no statistical claims. The inherited grammar has at most one of each primitive, one forward branch, sequential consumer, bounded crashes. No Keel Rust changes. Next: symbolic opcode/state encoding and CEGIS with solver-generated candidates. 

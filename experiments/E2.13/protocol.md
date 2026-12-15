@@ -1,0 +1,14 @@
+# E2.13 — protocole proposé (non exécuté)
+Statut : préparation, pas de validation à l'aveugle. Le présent auteur connaît les familles de problèmes. Un tiers doit produire les instances finales et conserver les réponses hors de portée des solveurs.
+## Bras
+A : LLM seul, énoncé métier. B : Python seul, modèle formel fourni par un tiers. C : même LLM + Keel Rust (commit figé). D : même LLM + laboratoire Python. Ajouter B-Rust si possible pour isoler le moteur. B reçoit une représentation supplémentaire : comparer B séparément, ne pas attribuer son avantage à la seule résolution. Pour C/D, même énoncé et accès au même modèle formel, ou mesurer séparément le coût de formalisation.
+## Échantillon
+24 instances inédites : 4 par famille (stock offline, paiement ambigu, provisioning, leases, pipeline, migration avec état existant). Dans chaque famille : faisable, impossible, hypothèse inconnue, variante couplée. Un tiers choisit les détails et vérifie que la réponse n'est pas encodée dans les noms des capacités. Répartir aléatoirement les ordres; 3 sessions indépendantes par bras et instance. Aucun historique des autres sessions.
+## Budget
+Même modèle/version et paramètres pour A/C/D; 30 000 tokens et 180 secondes par session, 1 GiB pour chaque processus solveur, 60 secondes cumulées de solveur incluses dans les 180. Mesurer temps, tokens, mémoire, coût de formalisation et appels. B sans LLM. Limites proposées à confirmer avant gel; aucun ajustement après observation.
+## Sortie
+JSON : verdict VERIFIED/REJECTED/UNKNOWN/UNSUPPORTED/BUDGET_EXCEEDED, hypothèses, garanties, architecture, trace de contre-exemple, alternatives, domaine de validité, temps et ressources. Une impossibilité globale exige un espace de candidats défini et complètement couvert ou une preuve; rejeter un candidat ne suffit pas.
+## Notation
+100 points : exactitude 25, validité des architectures 20, impossibilités 15, contre-exemples 15, alternatives 10, hypothèses manquantes 10, reproductibilité 5. Rubrique détaillée par instance établie par le tiers avant exécution; critères non applicables redistribués avant gel. Faux VERIFIED critique : compter séparément, ne pas masquer par moyenne. Deux évaluateurs anonymisés, arbitrage des désaccords. Comparer D-A et D-C par instance, moyenner les répétitions avant bootstrap apparié (10 000 tirages, seed 213), IC 95 %. Signal favorable proposé : gain moyen >=5 points, borne basse >0 et aucun excès de faux VERIFIED critiques. Sinon résultat négatif ou inconclusif selon IC; rapporter couverture et coût. Pas de classement B vs A sans contrôler la formalisation.
+## Gel
+Tiers conserve oracle et instances finales, publie SHA-256 avant toute résolution. Figer versions des moteurs, prompts, budgets, règles de notation. Les exemples publics ne sont pas les instances de test. Publier résultats bruts, traces et oracle après gel des réponses. Ce document n'est pas une preuve de pré-enregistrement externe.

@@ -1,0 +1,464 @@
+{
+  "runs": [
+    {
+      "crashes": 0,
+      "candidates": 3599,
+      "classes": 3580,
+      "pairs": 19,
+      "winners": 1120,
+      "winning_classes": 1109,
+      "baseline_states": 18543,
+      "reduced_states": 18406,
+      "baseline_seconds": 0.07746491400030209,
+      "reduced_seconds": 0.020454223999877286
+    },
+    {
+      "crashes": 1,
+      "candidates": 3599,
+      "classes": 3580,
+      "pairs": 19,
+      "winners": 11,
+      "winning_classes": 10,
+      "baseline_states": 54711,
+      "reduced_states": 54352,
+      "baseline_seconds": 0.06353658999978506,
+      "reduced_seconds": 0.06807467199996609
+    },
+    {
+      "crashes": 2,
+      "candidates": 3599,
+      "classes": 3580,
+      "pairs": 19,
+      "winners": 11,
+      "winning_classes": 10,
+      "baseline_states": 105812,
+      "reduced_states": 105161,
+      "baseline_seconds": 0.10012865400040027,
+      "reduced_seconds": 0.1039183110005979
+    }
+  ],
+  "examples": [
+    {
+      "code": [
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "ACK"
+      ],
+      "verdict": {
+        "valid": false,
+        "invalid": false,
+        "violations": {
+          "unique": [
+            [
+              "WRITE_EFFECT",
+              [
+                1,
+                1,
+                false,
+                false,
+                null,
+                null,
+                0
+              ]
+            ],
+            [
+              "CRASH",
+              [
+                0,
+                1,
+                false,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "WRITE_EFFECT",
+              [
+                1,
+                2,
+                false,
+                false,
+                null,
+                null,
+                1
+              ]
+            ]
+          ]
+        },
+        "states": 14,
+        "edges": 14
+      }
+    },
+    {
+      "code": [
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "ACK"
+      ],
+      "verdict": {
+        "valid": false,
+        "invalid": false,
+        "violations": {
+          "unique": [
+            [
+              "WRITE_ID",
+              [
+                1,
+                0,
+                true,
+                false,
+                null,
+                null,
+                0
+              ]
+            ],
+            [
+              "WRITE_EFFECT",
+              [
+                2,
+                1,
+                true,
+                false,
+                null,
+                null,
+                0
+              ]
+            ],
+            [
+              "CRASH",
+              [
+                0,
+                1,
+                true,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "WRITE_ID",
+              [
+                1,
+                1,
+                true,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "WRITE_EFFECT",
+              [
+                2,
+                2,
+                true,
+                false,
+                null,
+                null,
+                1
+              ]
+            ]
+          ]
+        },
+        "states": 13,
+        "edges": 13
+      }
+    },
+    {
+      "code": [
+        "READ",
+        4,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "ACK"
+      ],
+      "verdict": {
+        "valid": false,
+        "invalid": false,
+        "violations": {
+          "unique": [
+            [
+              "READ",
+              [
+                1,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "4",
+              [
+                2,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "WRITE_EFFECT",
+              [
+                3,
+                1,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "CRASH",
+              [
+                0,
+                1,
+                false,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "READ",
+              [
+                1,
+                1,
+                false,
+                false,
+                null,
+                false,
+                1
+              ]
+            ],
+            [
+              "4",
+              [
+                2,
+                1,
+                false,
+                false,
+                null,
+                false,
+                1
+              ]
+            ],
+            [
+              "WRITE_EFFECT",
+              [
+                3,
+                2,
+                false,
+                false,
+                null,
+                false,
+                1
+              ]
+            ]
+          ]
+        },
+        "states": 22,
+        "edges": 23
+      }
+    },
+    {
+      "code": [
+        "READ",
+        4,
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "ACK"
+      ],
+      "verdict": {
+        "valid": false,
+        "invalid": false,
+        "violations": {
+          "ack_after_effect": [
+            [
+              "READ",
+              [
+                1,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "4",
+              [
+                2,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "WRITE_ID",
+              [
+                3,
+                0,
+                true,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "CRASH",
+              [
+                0,
+                0,
+                true,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "READ",
+              [
+                1,
+                0,
+                true,
+                false,
+                null,
+                true,
+                1
+              ]
+            ],
+            [
+              "4",
+              [
+                4,
+                0,
+                true,
+                false,
+                null,
+                true,
+                1
+              ]
+            ],
+            [
+              "ACK",
+              [
+                5,
+                0,
+                true,
+                true,
+                null,
+                true,
+                1
+              ]
+            ]
+          ],
+          "terminal_effect": [
+            [
+              "READ",
+              [
+                1,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "4",
+              [
+                2,
+                0,
+                false,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "WRITE_ID",
+              [
+                3,
+                0,
+                true,
+                false,
+                null,
+                false,
+                0
+              ]
+            ],
+            [
+              "CRASH",
+              [
+                0,
+                0,
+                true,
+                false,
+                null,
+                null,
+                1
+              ]
+            ],
+            [
+              "READ",
+              [
+                1,
+                0,
+                true,
+                false,
+                null,
+                true,
+                1
+              ]
+            ],
+            [
+              "4",
+              [
+                4,
+                0,
+                true,
+                false,
+                null,
+                true,
+                1
+              ]
+            ],
+            [
+              "ACK",
+              [
+                5,
+                0,
+                true,
+                true,
+                null,
+                true,
+                1
+              ]
+            ]
+          ]
+        },
+        "states": 20,
+        "edges": 21
+      }
+    }
+  ]
+}

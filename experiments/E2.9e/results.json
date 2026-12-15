@@ -1,0 +1,284 @@
+{
+  "D1 independent": {
+    "groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 24,
+    "solutions": 256,
+    "equal": true
+  },
+  "D2 ordering interface": {
+    "groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 27,
+    "solutions": 192,
+    "equal": true
+  },
+  "D3 shared invariant": {
+    "groups": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 42,
+    "solutions": 128,
+    "equal": true
+  },
+  "D4 common transaction": {
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 42,
+    "solutions": 32,
+    "equal": true
+  },
+  "D5 broker": {
+    "groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 27,
+    "solutions": 128,
+    "equal": true
+  },
+  "D6 compensation": {
+    "groups": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1
+      ],
+      [
+        3
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 42,
+    "solutions": 192,
+    "equal": true
+  },
+  "D7 concurrent access": {
+    "groups": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 6561,
+    "solutions": 55,
+    "equal": true
+  },
+  "D8 unsatisfiable": {
+    "groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 27,
+    "solutions": 0,
+    "equal": true
+  },
+  "D9 combined": {
+    "groups": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 45,
+    "solutions": 32,
+    "equal": true
+  },
+  "E2.9d baseline": {
+    "groups": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "exhaustive": 6561,
+    "factorized": 24,
+    "solutions": 1,
+    "equal": true
+  }
+}

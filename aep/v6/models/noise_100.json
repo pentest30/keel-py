@@ -1,0 +1,324 @@
+{
+  "schema": "aep/0.2-experimental",
+  "control_flow": {
+    "Handle": [
+      [
+        "op",
+        "begin",
+        true,
+        null
+      ],
+      [
+        "op",
+        "track_order",
+        false,
+        null
+      ],
+      [
+        "op",
+        "flush",
+        true,
+        null
+      ],
+      [
+        "assign",
+        "id",
+        [
+          "read",
+          "order.Id"
+        ]
+      ],
+      [
+        "op",
+        "track_event",
+        false,
+        [
+          "read",
+          "id"
+        ]
+      ],
+      [
+        "op",
+        "flush",
+        true,
+        null
+      ],
+      [
+        "op",
+        "commit",
+        true,
+        null
+      ]
+    ],
+    "Relay": [
+      [
+        "op",
+        "confirm",
+        true,
+        [
+          "read",
+          "e.Id"
+        ]
+      ],
+      [
+        "op",
+        "mark",
+        true,
+        [
+          "read",
+          "e.Id"
+        ]
+      ]
+    ]
+  },
+  "operations": [
+    {
+      "id": "op_1",
+      "path": [
+        "Handle",
+        0
+      ],
+      "instruction": [
+        "op",
+        "begin",
+        true,
+        null
+      ]
+    },
+    {
+      "id": "op_2",
+      "path": [
+        "Handle",
+        1
+      ],
+      "instruction": [
+        "op",
+        "track_order",
+        false,
+        null
+      ]
+    },
+    {
+      "id": "op_3",
+      "path": [
+        "Handle",
+        2
+      ],
+      "instruction": [
+        "op",
+        "flush",
+        true,
+        null
+      ]
+    },
+    {
+      "id": "op_4",
+      "path": [
+        "Handle",
+        3
+      ],
+      "instruction": [
+        "assign",
+        "id",
+        [
+          "read",
+          "order.Id"
+        ]
+      ]
+    },
+    {
+      "id": "op_5",
+      "path": [
+        "Handle",
+        4
+      ],
+      "instruction": [
+        "op",
+        "track_event",
+        false,
+        [
+          "read",
+          "id"
+        ]
+      ]
+    },
+    {
+      "id": "op_6",
+      "path": [
+        "Handle",
+        5
+      ],
+      "instruction": [
+        "op",
+        "flush",
+        true,
+        null
+      ]
+    },
+    {
+      "id": "op_7",
+      "path": [
+        "Handle",
+        6
+      ],
+      "instruction": [
+        "op",
+        "commit",
+        true,
+        null
+      ]
+    },
+    {
+      "id": "op_8",
+      "path": [
+        "Relay",
+        0
+      ],
+      "instruction": [
+        "op",
+        "confirm",
+        true,
+        [
+          "read",
+          "e.Id"
+        ]
+      ]
+    },
+    {
+      "id": "op_9",
+      "path": [
+        "Relay",
+        1
+      ],
+      "instruction": [
+        "op",
+        "mark",
+        true,
+        [
+          "read",
+          "e.Id"
+        ]
+      ]
+    }
+  ],
+  "unknowns": [],
+  "properties": {
+    "identity": "persisted_order is None or persisted_order == persisted_event",
+    "delivery": "marked subset accepted",
+    "confirmation": "marked subset confirmed"
+  },
+  "environment": {
+    "broker_outcome": [
+      "reject",
+      "accept_ack",
+      "accept_lost_ack"
+    ]
+  },
+  "configurations": {
+    "confirms_enabled": [
+      true,
+      false
+    ]
+  },
+  "contracts_used": {
+    "db.Begin": {
+      "primitive": "begin",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "begin"
+      ]
+    },
+    "db.TrackOrder": {
+      "primitive": "track_order",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "track_order"
+      ]
+    },
+    "db.TrackEvent": {
+      "primitive": "track_event",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "track_event"
+      ]
+    },
+    "db.Flush": {
+      "primitive": "flush",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "flush"
+      ]
+    },
+    "db.Commit": {
+      "primitive": "commit",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "commit"
+      ]
+    },
+    "broker.PublishConfirmed": {
+      "primitive": "confirm",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "confirm"
+      ]
+    },
+    "broker.Publish": {
+      "primitive": "send",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "send"
+      ]
+    },
+    "db.MarkSent": {
+      "primitive": "mark",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "mark"
+      ]
+    },
+    "telemetry.Record": {
+      "primitive": "pure_total",
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL",
+      "evidence": {
+        "kind": "synthetic_fixture"
+      },
+      "effects": [
+        "pure_total"
+      ]
+    }
+  }
+}

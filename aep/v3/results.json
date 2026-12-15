@@ -1,0 +1,800 @@
+[
+  {
+    "case": "baseline",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 264,
+    "full_chars": 305,
+    "slice_chars": 305,
+    "trace": {}
+  },
+  {
+    "case": "early_read",
+    "verdict": {
+      "identity": "REJECTED",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 264,
+    "full_chars": 305,
+    "slice_chars": 305,
+    "trace": {
+      "identity": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          0,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "no_confirm",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 255,
+    "full_chars": 302,
+    "slice_chars": 302,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "no_await",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 258,
+    "full_chars": 306,
+    "slice_chars": 306,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          false
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "catch_swallow",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 281,
+    "full_chars": 318,
+    "slice_chars": 318,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "catch_rethrow",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 289,
+    "full_chars": 327,
+    "slice_chars": 327,
+    "trace": {}
+  },
+  {
+    "case": "branch_skip",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 286,
+    "full_chars": 324,
+    "slice_chars": 324,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "branch_return",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 295,
+    "full_chars": 334,
+    "slice_chars": 334,
+    "trace": {}
+  },
+  {
+    "case": "wrong_message",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 268,
+    "full_chars": 309,
+    "slice_chars": 309,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          true
+        ],
+        [
+          "mark",
+          99,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "early_commit",
+    "verdict": {
+      "identity": "REJECTED",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 264,
+    "full_chars": 305,
+    "slice_chars": 305,
+    "trace": {
+      "identity": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "commit",
+          null,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "unknown_call",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 256,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "wrapper.Publish"
+    }
+  },
+  {
+    "case": "unsupported_loop",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 281,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "Unexpected token Token('LBRACE', '{') at line 11, column 15.\nExpected one of: \n\t* SEMICOLON\nPrevious tokens: [Token('RPAR', ')')]\n"
+    }
+  },
+  {
+    "case": "helper",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 307,
+    "full_chars": 305,
+    "slice_chars": 305,
+    "trace": {}
+  },
+  {
+    "case": "helper_unconfirmed",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 298,
+    "full_chars": 302,
+    "slice_chars": 302,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "helper_unawaited",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 301,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "helper Publish"
+    }
+  },
+  {
+    "case": "helper_recursive",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 287,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "helper Publish"
+    }
+  },
+  {
+    "case": "helper_unknown",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 300,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "external.Publish"
+    }
+  },
+  {
+    "case": "helper_catch",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 324,
+    "full_chars": 318,
+    "slice_chars": 318,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "helper_return",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "scenarios": 0,
+    "source_chars": 278,
+    "full_chars": null,
+    "slice_chars": null,
+    "trace": {
+      "unknown": "helper scope Publish"
+    }
+  },
+  {
+    "case": "noise_10",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 507,
+    "full_chars": 615,
+    "slice_chars": 305,
+    "trace": {}
+  },
+  {
+    "case": "noise_bad_10",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 498,
+    "full_chars": 612,
+    "slice_chars": 302,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "noise_100",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 2307,
+    "full_chars": 3405,
+    "slice_chars": 305,
+    "trace": {}
+  },
+  {
+    "case": "noise_bad_100",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 2298,
+    "full_chars": 3402,
+    "slice_chars": 302,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  },
+  {
+    "case": "noise_1000",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "scenarios": 8,
+    "source_chars": 20307,
+    "full_chars": 31305,
+    "slice_chars": 305,
+    "trace": {}
+  },
+  {
+    "case": "noise_bad_1000",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "scenarios": 8,
+    "source_chars": 20298,
+    "full_chars": 31302,
+    "slice_chars": 302,
+    "trace": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    }
+  }
+]

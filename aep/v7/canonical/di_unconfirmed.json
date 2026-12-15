@@ -1,0 +1,162 @@
+{
+  "schema": "aep/0.2",
+  "profile": "delivery",
+  "control_flow": {
+    "Publish": [
+      {
+        "name": "producer.Send",
+        "awaited": true,
+        "arg": null
+      }
+    ],
+    "Retry": [
+      {
+        "name": "ids.Reuse",
+        "awaited": false,
+        "arg": null
+      },
+      {
+        "name": "scheduler.Retry",
+        "awaited": false,
+        "arg": null
+      }
+    ],
+    "Consume": [
+      {
+        "name": "store.CommitEffectAndId",
+        "awaited": true,
+        "arg": null
+      },
+      {
+        "name": "consumer.Ack",
+        "awaited": true,
+        "arg": null
+      }
+    ],
+    "Configure": [
+      {
+        "name": "dedup.Retention",
+        "awaited": false,
+        "arg": [
+          "const",
+          10
+        ]
+      },
+      {
+        "name": "scheduler.Delay",
+        "awaited": false,
+        "arg": [
+          "const",
+          2
+        ]
+      }
+    ]
+  },
+  "operations": [
+    {
+      "method": "Publish",
+      "name": "producer.Send",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Retry",
+      "name": "ids.Reuse",
+      "awaited": false,
+      "arg": null
+    },
+    {
+      "method": "Retry",
+      "name": "scheduler.Retry",
+      "awaited": false,
+      "arg": null
+    },
+    {
+      "method": "Consume",
+      "name": "store.CommitEffectAndId",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Consume",
+      "name": "consumer.Ack",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Configure",
+      "name": "dedup.Retention",
+      "awaited": false,
+      "arg": [
+        "const",
+        10
+      ]
+    },
+    {
+      "method": "Configure",
+      "name": "scheduler.Delay",
+      "awaited": false,
+      "arg": [
+        "const",
+        2
+      ]
+    }
+  ],
+  "environment": {
+    "first": [
+      "reject",
+      "ack",
+      "lost_ack"
+    ],
+    "crash": [
+      "none",
+      "before_commit",
+      "after_effect"
+    ]
+  },
+  "configurations": {},
+  "properties": {
+    "stable_identity": "stable_identity",
+    "at_most_once": "at_most_once",
+    "ack_after_persist": "ack_after_persist",
+    "confirmed_before_mark": "confirmed_before_mark",
+    "recovered_within_bound": "recovered_within_bound"
+  },
+  "unknowns": [],
+  "assumptions": [
+    "synthetic fixture contracts",
+    "sequential consumer",
+    "at most two attempts",
+    "recovery at scenario end, not a time bound"
+  ],
+  "contracts_used": {
+    "producer.Send": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "ids.Reuse": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "scheduler.Retry": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "store.CommitEffectAndId": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "consumer.Ack": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "dedup.Retention": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    },
+    "scheduler.Delay": {
+      "version": "fixture/1",
+      "status": "EXPERIMENTAL"
+    }
+  }
+}

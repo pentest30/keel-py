@@ -1,0 +1,1322 @@
+[
+  {
+    "n": 1,
+    "method": "BFS",
+    "median_ms": 0.2823969999781184,
+    "checks": 3,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 1,
+        "method": "BFS",
+        "ms": 0.2823969999781184,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "BFS",
+        "ms": 0.40954499991130433,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "BFS",
+        "ms": 0.020450000079108577,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 1,
+    "method": "SMT",
+    "median_ms": 8.584803000076136,
+    "checks": 1,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 1,
+        "method": "SMT",
+        "ms": 71.4002670000582,
+        "checks": 1,
+        "states": 7,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "SMT",
+        "ms": 8.584803000076136,
+        "checks": 1,
+        "states": 7,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "SMT",
+        "ms": 7.387735000065732,
+        "checks": 1,
+        "states": 7,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 1,
+    "method": "CEGIS",
+    "median_ms": 0.028913000051034032,
+    "checks": 3,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 1,
+        "method": "CEGIS",
+        "ms": 0.055741999972269696,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "CEGIS",
+        "ms": 0.024155999994945887,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "CEGIS",
+        "ms": 0.028913000051034032,
+        "checks": 3,
+        "states": 29,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 1,
+    "method": "Factorisation",
+    "median_ms": 0.02237300009255705,
+    "checks": 4,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 1,
+        "method": "Factorisation",
+        "ms": 0.02758100004029984,
+        "checks": 4,
+        "states": 36,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "Factorisation",
+        "ms": 0.02237300009255705,
+        "checks": 4,
+        "states": 36,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "method": "Factorisation",
+        "ms": 0.019688999941536167,
+        "checks": 4,
+        "states": 36,
+        "complete": true,
+        "solutions": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "method": "BFS",
+    "median_ms": 1.1083860000553614,
+    "checks": 81,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 4,
+        "method": "BFS",
+        "ms": 1.5087869999206305,
+        "checks": 81,
+        "states": 2164,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "BFS",
+        "ms": 1.06596399996306,
+        "checks": 81,
+        "states": 2164,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "BFS",
+        "ms": 1.1083860000553614,
+        "checks": 81,
+        "states": 2164,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "method": "SMT",
+    "median_ms": 4.029097000056936,
+    "checks": 1,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 4,
+        "method": "SMT",
+        "ms": 8.569991000058508,
+        "checks": 1,
+        "states": 22,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "SMT",
+        "ms": 4.029097000056936,
+        "checks": 1,
+        "states": 22,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "SMT",
+        "ms": 3.716646000043511,
+        "checks": 1,
+        "states": 22,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "method": "CEGIS",
+    "median_ms": 0.1798259999077345,
+    "checks": 9,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 4,
+        "method": "CEGIS",
+        "ms": 0.2236200000425015,
+        "checks": 9,
+        "states": 287,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "CEGIS",
+        "ms": 0.1798259999077345,
+        "checks": 9,
+        "states": 287,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "CEGIS",
+        "ms": 0.15373600001566956,
+        "checks": 9,
+        "states": 287,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "method": "Factorisation",
+    "median_ms": 0.06457500001033623,
+    "checks": 13,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 4,
+        "method": "Factorisation",
+        "ms": 0.09257699991849222,
+        "checks": 13,
+        "states": 138,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "Factorisation",
+        "ms": 0.06457500001033623,
+        "checks": 13,
+        "states": 138,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "method": "Factorisation",
+        "ms": 0.06201200005762075,
+        "checks": 13,
+        "states": 138,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "method": "BFS",
+    "median_ms": 156.71978000000308,
+    "checks": 6561,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 8,
+        "method": "BFS",
+        "ms": 149.55801799999335,
+        "checks": 6561,
+        "states": 264684,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "BFS",
+        "ms": 156.71978000000308,
+        "checks": 6561,
+        "states": 264684,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "BFS",
+        "ms": 184.9032070000476,
+        "checks": 6561,
+        "states": 264684,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "method": "SMT",
+    "median_ms": 6.329763999929128,
+    "checks": 1,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 8,
+        "method": "SMT",
+        "ms": 8.130431000040517,
+        "checks": 1,
+        "states": 56,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "SMT",
+        "ms": 6.329763999929128,
+        "checks": 1,
+        "states": 56,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "SMT",
+        "ms": 6.071077999990848,
+        "checks": 1,
+        "states": 56,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "method": "CEGIS",
+    "median_ms": 0.9259370000336276,
+    "checks": 17,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 8,
+        "method": "CEGIS",
+        "ms": 0.9259370000336276,
+        "checks": 17,
+        "states": 1328,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "CEGIS",
+        "ms": 0.9982439999021153,
+        "checks": 17,
+        "states": 1328,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "CEGIS",
+        "ms": 0.7512990000577702,
+        "checks": 17,
+        "states": 1328,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "method": "Factorisation",
+    "median_ms": 0.13469900000018242,
+    "checks": 25,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 8,
+        "method": "Factorisation",
+        "ms": 0.23165200002495112,
+        "checks": 25,
+        "states": 288,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "Factorisation",
+        "ms": 0.13469900000018242,
+        "checks": 25,
+        "states": 288,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "method": "Factorisation",
+        "ms": 0.13148400000773108,
+        "checks": 25,
+        "states": 288,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "method": "BFS",
+    "median_ms": 1695.4463360000318,
+    "checks": 59049,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 10,
+        "method": "BFS",
+        "ms": 1686.428052999986,
+        "checks": 59049,
+        "states": 2610924,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "BFS",
+        "ms": 1725.2587049999875,
+        "checks": 59049,
+        "states": 2610924,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "BFS",
+        "ms": 1695.4463360000318,
+        "checks": 59049,
+        "states": 2610924,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "method": "SMT",
+    "median_ms": 6.8009679999931905,
+    "checks": 1,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 10,
+        "method": "SMT",
+        "ms": 7.9434320000473235,
+        "checks": 1,
+        "states": 79,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "SMT",
+        "ms": 6.272707000107403,
+        "checks": 1,
+        "states": 79,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "SMT",
+        "ms": 6.8009679999931905,
+        "checks": 1,
+        "states": 79,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "method": "CEGIS",
+    "median_ms": 1.782260000027236,
+    "checks": 21,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 10,
+        "method": "CEGIS",
+        "ms": 1.782260000027236,
+        "checks": 21,
+        "states": 2279,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "CEGIS",
+        "ms": 1.8015489999925194,
+        "checks": 21,
+        "states": 2279,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "CEGIS",
+        "ms": 1.7822109999769964,
+        "checks": 21,
+        "states": 2279,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "method": "Factorisation",
+    "median_ms": 0.2596539999331071,
+    "checks": 31,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 10,
+        "method": "Factorisation",
+        "ms": 0.27949200000421115,
+        "checks": 31,
+        "states": 369,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "Factorisation",
+        "ms": 0.2596539999331071,
+        "checks": 31,
+        "states": 369,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 10,
+        "method": "Factorisation",
+        "ms": 0.16980999998850166,
+        "checks": 31,
+        "states": 369,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "method": "BFS",
+    "median_ms": 2000.0365160000229,
+    "checks": 45151,
+    "complete": 0,
+    "runs": [
+      {
+        "n": 12,
+        "method": "BFS",
+        "ms": 2000.002491000032,
+        "checks": 45151,
+        "states": 2938667,
+        "complete": false,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "BFS",
+        "ms": 2000.0365160000229,
+        "checks": 43300,
+        "states": 2726187,
+        "complete": false,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "BFS",
+        "ms": 2000.1990360000264,
+        "checks": 43970,
+        "states": 2793602,
+        "complete": false,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "method": "SMT",
+    "median_ms": 10.566226000037204,
+    "checks": 1,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 12,
+        "method": "SMT",
+        "ms": 13.169396999956007,
+        "checks": 1,
+        "states": 106,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "SMT",
+        "ms": 10.566226000037204,
+        "checks": 1,
+        "states": 106,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "SMT",
+        "ms": 5.896677999999156,
+        "checks": 1,
+        "states": 106,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "method": "CEGIS",
+    "median_ms": 2.28357900004994,
+    "checks": 25,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 12,
+        "method": "CEGIS",
+        "ms": 2.505315000007613,
+        "checks": 25,
+        "states": 3596,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "CEGIS",
+        "ms": 2.28357900004994,
+        "checks": 25,
+        "states": 3596,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "CEGIS",
+        "ms": 2.2361789999649773,
+        "checks": 25,
+        "states": 3596,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "method": "Factorisation",
+    "median_ms": 0.2496480000218071,
+    "checks": 37,
+    "complete": 3,
+    "runs": [
+      {
+        "n": 12,
+        "method": "Factorisation",
+        "ms": 0.3155860000561006,
+        "checks": 37,
+        "states": 454,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "Factorisation",
+        "ms": 0.2496480000218071,
+        "checks": 37,
+        "states": 454,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 12,
+        "method": "Factorisation",
+        "ms": 0.21521699989079934,
+        "checks": 37,
+        "states": 454,
+        "complete": true,
+        "solutions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+]

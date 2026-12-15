@@ -1,0 +1,2337 @@
+{
+  "counts": {
+    "generated": 32292,
+    "pruned": 7012,
+    "checked": 25280,
+    "invalid": 22634
+  },
+  "violation_masks": {
+    "unique": 774,
+    "ack_after_effect+terminal_effect": 1535,
+    "unique+terminal_ack": 158,
+    "terminal_effect+terminal_ack": 80,
+    "ack_after_effect+terminal_effect+terminal_ack": 61,
+    "terminal_ack": 27,
+    "none": 11
+  },
+  "programs": [
+    [
+      "READ",
+      "BEGIN",
+      "WRITE_ID",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      4,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      5,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      5,
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      6,
+      "BEGIN",
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      6,
+      "BEGIN",
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      "WRITE_ID",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      4,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      5,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      5,
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "WRITE_ID",
+      "READ",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ]
+  ],
+  "configurations": [
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": false,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        2,
+        3,
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": false,
+      "valid": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": false,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": false,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "atomic": true,
+      "unique": true,
+      "idempotent": true,
+      "valid": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "observational_classes": [
+    [
+      1,
+      4,
+      6,
+      7,
+      10
+    ],
+    [
+      2,
+      3,
+      5,
+      8,
+      9
+    ],
+    [
+      11
+    ]
+  ],
+  "minimal_capabilities": [
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": false,
+      "program": 11,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": false,
+      "lost_ack": true,
+      "program": 11,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": false,
+      "program": 11,
+      "minimal": []
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic"
+        ]
+      ]
+    },
+    {
+      "workers": 1,
+      "own": true,
+      "lost_ack": true,
+      "program": 11,
+      "minimal": []
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": false,
+      "program": 11,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": false,
+      "lost_ack": true,
+      "program": 11,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": false,
+      "program": 11,
+      "minimal": []
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 1,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 2,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 3,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 4,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 5,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 6,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 7,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 8,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 9,
+      "minimal": [
+        [
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 10,
+      "minimal": [
+        [
+          "atomic",
+          "idempotent"
+        ],
+        [
+          "atomic",
+          "unique"
+        ]
+      ]
+    },
+    {
+      "workers": 2,
+      "own": true,
+      "lost_ack": true,
+      "program": 11,
+      "minimal": []
+    }
+  ]
+}

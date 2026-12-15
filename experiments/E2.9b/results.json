@@ -1,0 +1,316 @@
+{
+  "1": {
+    "found": [
+      [
+        "BEGIN",
+        "READ",
+        "WRITE_ID",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        4,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        5,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        5,
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "WRITE_ID",
+        "READ",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        "WRITE_ID",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        4,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        5,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        5,
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        6,
+        "BEGIN",
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        6,
+        "BEGIN",
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ]
+    ],
+    "reference": 11,
+    "equal": true,
+    "complete": true,
+    "details": [
+      {
+        "length": 2,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 3,
+        "rejected": 0,
+        "seconds": 0.003181995999511855
+      },
+      {
+        "length": 3,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 4,
+        "rejected": 0,
+        "seconds": 0.006850308999673871
+      },
+      {
+        "length": 4,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 5,
+        "rejected": 0,
+        "seconds": 0.17715917199984688
+      },
+      {
+        "length": 5,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 6,
+        "rejected": 0,
+        "seconds": 0.20096847500008153
+      },
+      {
+        "length": 6,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 7,
+        "rejected": 0,
+        "seconds": 0.2914991910001845
+      },
+      {
+        "length": 7,
+        "status": "unsat",
+        "calls": 12,
+        "scenarios": 8,
+        "rejected": 0,
+        "seconds": 0.7138925810004366
+      }
+    ],
+    "seconds": 1.5416670960003103
+  },
+  "2": {
+    "found": [
+      [
+        "BEGIN",
+        "READ",
+        "WRITE_ID",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        4,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        5,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "READ",
+        5,
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "BEGIN",
+        "WRITE_ID",
+        "READ",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        "WRITE_ID",
+        5,
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        4,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        5,
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        "BEGIN",
+        5,
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        6,
+        "BEGIN",
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      [
+        "READ",
+        6,
+        "BEGIN",
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ]
+    ],
+    "reference": 11,
+    "equal": true,
+    "complete": true,
+    "details": [
+      {
+        "length": 2,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 3,
+        "rejected": 0,
+        "seconds": 0.0013826200001858524
+      },
+      {
+        "length": 3,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 4,
+        "rejected": 0,
+        "seconds": 0.003928436999558471
+      },
+      {
+        "length": 4,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 5,
+        "rejected": 0,
+        "seconds": 0.199734226000146
+      },
+      {
+        "length": 5,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 6,
+        "rejected": 0,
+        "seconds": 0.2162686539995775
+      },
+      {
+        "length": 6,
+        "status": "unsat",
+        "calls": 1,
+        "scenarios": 7,
+        "rejected": 0,
+        "seconds": 0.33264170499933243
+      },
+      {
+        "length": 7,
+        "status": "unsat",
+        "calls": 12,
+        "scenarios": 8,
+        "rejected": 0,
+        "seconds": 0.7355615440001202
+      }
+    ],
+    "seconds": 1.6261584849999053
+  }
+}

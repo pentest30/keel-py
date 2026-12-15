@@ -1,0 +1,74 @@
+[
+  {
+    "resources": 1,
+    "candidates": 3,
+    "solutions": 1,
+    "states": 29,
+    "edges": 29,
+    "bfs_ms": 0.045608000618813094,
+    "atomic_states": 7
+  },
+  {
+    "resources": 2,
+    "candidates": 9,
+    "solutions": 1,
+    "states": 144,
+    "edges": 150,
+    "bfs_ms": 0.0826719997348846,
+    "atomic_states": 11
+  },
+  {
+    "resources": 3,
+    "candidates": 27,
+    "solutions": 1,
+    "states": 588,
+    "edges": 612,
+    "bfs_ms": 0.31202100035443436,
+    "atomic_states": 16
+  },
+  {
+    "resources": 4,
+    "candidates": 81,
+    "solutions": 1,
+    "states": 2164,
+    "edges": 2260,
+    "bfs_ms": 1.0457870002937852,
+    "atomic_states": 22
+  },
+  {
+    "resources": 5,
+    "candidates": 243,
+    "solutions": 1,
+    "states": 7552,
+    "edges": 7888,
+    "bfs_ms": 3.8405499999498716,
+    "atomic_states": 29
+  },
+  {
+    "resources": 6,
+    "candidates": 729,
+    "solutions": 1,
+    "states": 25308,
+    "edges": 26400,
+    "bfs_ms": 13.421280999864393,
+    "atomic_states": 37
+  },
+  {
+    "resources": 7,
+    "candidates": 2187,
+    "solutions": 1,
+    "states": 82596,
+    "edges": 86148,
+    "bfs_ms": 49.461336000604206,
+    "atomic_states": 46
+  },
+  {
+    "resources": 8,
+    "candidates": 6561,
+    "solutions": 1,
+    "states": 264684,
+    "edges": 275880,
+    "bfs_ms": 152.25277100034873,
+    "atomic_states": 56
+  }
+]

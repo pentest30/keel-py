@@ -1,0 +1,35 @@
+{
+  "0": {
+    "candidates": 3599,
+    "bfs": 1120,
+    "smt": 1120,
+    "equal": true,
+    "bfs_seconds": 0.013101972999720601,
+    "encoding_seconds": 0.0038252379999903496,
+    "smt_seconds": 2.743528852000054,
+    "missing": [],
+    "extra": []
+  },
+  "1": {
+    "candidates": 3599,
+    "bfs": 11,
+    "smt": 11,
+    "equal": true,
+    "bfs_seconds": 0.04191353700025502,
+    "encoding_seconds": 0.008735757000067679,
+    "smt_seconds": 0.010621600999911607,
+    "missing": [],
+    "extra": []
+  },
+  "2": {
+    "candidates": 3599,
+    "bfs": 11,
+    "smt": 11,
+    "equal": true,
+    "bfs_seconds": 0.08308283599944843,
+    "encoding_seconds": 0.010832441999809816,
+    "smt_seconds": 0.008367302999431558,
+    "missing": [],
+    "extra": []
+  }
+}

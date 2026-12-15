@@ -1,0 +1,11 @@
+{
+  "db.Begin": "begin",
+  "db.TrackOrder": "track_order",
+  "db.TrackEvent": "track_event",
+  "db.Flush": "flush",
+  "db.Commit": "commit",
+  "broker.PublishConfirmed": "confirm",
+  "broker.Publish": "send",
+  "db.MarkSent": "mark",
+  "telemetry.Record": "pure_total"
+}

@@ -1,0 +1,692 @@
+{
+  "stock": [
+    {
+      "policy": "unrestricted",
+      "states": 4,
+      "edges": 4,
+      "verdicts": {
+        "no_oversell": false,
+        "all_requests_accepted": true,
+        "offline_decision": true,
+        "quota_honored": true
+      },
+      "witnesses": {
+        "no_oversell": [
+          [
+            "decide_0",
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            "decide_1",
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "policy": "quota",
+      "states": 4,
+      "edges": 4,
+      "verdicts": {
+        "no_oversell": true,
+        "all_requests_accepted": false,
+        "offline_decision": true,
+        "quota_honored": true
+      },
+      "witnesses": {
+        "all_requests_accepted": [
+          [
+            "decide_1",
+            [
+              0,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "policy": "central",
+      "states": 5,
+      "edges": 4,
+      "verdicts": {
+        "no_oversell": true,
+        "all_requests_accepted": false,
+        "offline_decision": false,
+        "quota_honored": true
+      },
+      "witnesses": {
+        "offline_decision": [],
+        "all_requests_accepted": [
+          [
+            "decide_0",
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            "decide_1",
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "payment": [
+    {
+      "retry": false,
+      "idempotent": false,
+      "query": false,
+      "states": 6,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": false,
+        "terminal_confirmed": false
+      },
+      "witnesses": {
+        "terminal_confirmed": [
+          [
+            "accepted_response_lost",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "stop",
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "terminal_effect": [
+          [
+            "not_accepted_response_lost",
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            "stop",
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "retry": false,
+      "idempotent": false,
+      "query": true,
+      "states": 4,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": true,
+        "terminal_confirmed": true
+      },
+      "witnesses": {}
+    },
+    {
+      "retry": false,
+      "idempotent": true,
+      "query": false,
+      "states": 6,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": false,
+        "terminal_confirmed": false
+      },
+      "witnesses": {
+        "terminal_confirmed": [
+          [
+            "accepted_response_lost",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "stop",
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "terminal_effect": [
+          [
+            "not_accepted_response_lost",
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            "stop",
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "retry": false,
+      "idempotent": true,
+      "query": true,
+      "states": 4,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": true,
+        "terminal_confirmed": true
+      },
+      "witnesses": {}
+    },
+    {
+      "retry": true,
+      "idempotent": false,
+      "query": false,
+      "states": 5,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": false,
+        "terminal_effect": false,
+        "terminal_confirmed": true
+      },
+      "witnesses": {
+        "at_most_once": [
+          [
+            "accepted_response_lost",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "retry_confirmed",
+            [
+              2,
+              2
+            ]
+          ]
+        ],
+        "terminal_effect": [
+          [
+            "accepted_response_lost",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "retry_confirmed",
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "retry": true,
+      "idempotent": false,
+      "query": true,
+      "states": 4,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": true,
+        "terminal_confirmed": true
+      },
+      "witnesses": {}
+    },
+    {
+      "retry": true,
+      "idempotent": true,
+      "query": false,
+      "states": 4,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": true,
+        "terminal_confirmed": true
+      },
+      "witnesses": {}
+    },
+    {
+      "retry": true,
+      "idempotent": true,
+      "query": true,
+      "states": 4,
+      "edges": 5,
+      "verdicts": {
+        "at_most_once": true,
+        "terminal_effect": true,
+        "terminal_confirmed": true
+      },
+      "witnesses": {}
+    }
+  ],
+  "provisioning": [
+    {
+      "order": 0,
+      "compensation": "none",
+      "atomic": false,
+      "states": 5,
+      "edges": 4,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": false,
+        "success_complete": true,
+        "failure_clean": false
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "terminal_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              1,
+              0,
+              2
+            ]
+          ]
+        ],
+        "failure_clean": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              1,
+              0,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 0,
+      "compensation": "none",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    },
+    {
+      "order": 0,
+      "compensation": "fallible",
+      "atomic": false,
+      "states": 5,
+      "edges": 5,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": false,
+        "success_complete": true,
+        "failure_clean": false
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "terminal_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              1,
+              0,
+              2
+            ]
+          ]
+        ],
+        "failure_clean": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              1,
+              0,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 0,
+      "compensation": "fallible",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    },
+    {
+      "order": 0,
+      "compensation": "reliable",
+      "atomic": false,
+      "states": 4,
+      "edges": 4,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              1,
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 0,
+      "compensation": "reliable",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    },
+    {
+      "order": 1,
+      "compensation": "none",
+      "atomic": false,
+      "states": 5,
+      "edges": 4,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": false,
+        "success_complete": true,
+        "failure_clean": false
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        "terminal_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "failure_clean": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              0,
+              1,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 1,
+      "compensation": "none",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    },
+    {
+      "order": 1,
+      "compensation": "fallible",
+      "atomic": false,
+      "states": 5,
+      "edges": 5,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": false,
+        "success_complete": true,
+        "failure_clean": false
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        ],
+        "terminal_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              0,
+              1,
+              2
+            ]
+          ]
+        ],
+        "failure_clean": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ],
+          [
+            "second_rejected",
+            [
+              2,
+              0,
+              1,
+              2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 1,
+      "compensation": "fallible",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    },
+    {
+      "order": 1,
+      "compensation": "reliable",
+      "atomic": false,
+      "states": 4,
+      "edges": 4,
+      "verdicts": {
+        "always_consistent": false,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {
+        "always_consistent": [
+          [
+            "first_success",
+            [
+              1,
+              0,
+              1,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "order": 1,
+      "compensation": "reliable",
+      "atomic": true,
+      "states": 3,
+      "edges": 2,
+      "verdicts": {
+        "always_consistent": true,
+        "terminal_consistent": true,
+        "success_complete": true,
+        "failure_clean": true
+      },
+      "witnesses": {}
+    }
+  ]
+}

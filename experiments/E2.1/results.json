@@ -1,0 +1,1718 @@
+{
+  "cases": {
+    "atomic": {
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 20,
+      "edges": 24,
+      "max_depth": 10,
+      "witnesses": {}
+    },
+    "split": {
+      "verdict": {
+        "unique_effect": "REJECTED",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 22,
+      "edges": 23,
+      "max_depth": 9,
+      "witnesses": {
+        "unique_effect": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              2,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              2,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              3,
+              2,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "early_ack": {
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 13,
+      "edges": 15,
+      "max_depth": 6,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              false,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "no_identity": {
+      "verdict": {
+        "unique_effect": "REJECTED",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 9,
+      "edges": 8,
+      "max_depth": 4,
+      "witnesses": {
+        "unique_effect": [
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              2,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "identity_first": {
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 20,
+      "edges": 21,
+      "max_depth": 8,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_ID",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              5,
+              0,
+              true,
+              true,
+              null,
+              true,
+              1
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_ID",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              5,
+              0,
+              true,
+              true,
+              null,
+              true,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "candidates": [
+    {
+      "program": [
+        "READ_ID",
+        "SKIP_IF_ID",
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "ACK"
+      ],
+      "verdict": {
+        "unique_effect": "REJECTED",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 22,
+      "edges": 23,
+      "max_depth": 9,
+      "witnesses": {
+        "unique_effect": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              2,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              2,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              3,
+              2,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "READ_ID",
+        "SKIP_IF_ID",
+        "BEGIN",
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT",
+        "ACK"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 20,
+      "edges": 24,
+      "max_depth": 10,
+      "witnesses": {}
+    },
+    {
+      "program": [
+        "WRITE_EFFECT",
+        "ACK",
+        "WRITE_ID"
+      ],
+      "verdict": {
+        "unique_effect": "REJECTED",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 13,
+      "edges": 12,
+      "max_depth": 5,
+      "witnesses": {
+        "unique_effect": [
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              1,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "WRITE_EFFECT",
+            "before": [
+              0,
+              1,
+              false,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              2,
+              false,
+              false,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "READ_ID",
+        "SKIP_IF_ID",
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "ACK"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 20,
+      "edges": 21,
+      "max_depth": 8,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_ID",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              5,
+              0,
+              true,
+              true,
+              null,
+              true,
+              1
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "WRITE_ID",
+            "before": [
+              2,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              3,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ]
+          },
+          {
+            "op": "READ_ID",
+            "before": [
+              0,
+              0,
+              true,
+              false,
+              null,
+              false,
+              1
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "SKIP_IF_ID",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              4,
+              0,
+              true,
+              false,
+              null,
+              true,
+              1
+            ],
+            "after": [
+              5,
+              0,
+              true,
+              true,
+              null,
+              true,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "READ_ID",
+        "SKIP_IF_ID",
+        "BEGIN",
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT",
+        "ACK"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "VERIFIED_IN_MODEL",
+        "recovery_after_one_crash": "VERIFIED_IN_MODEL"
+      },
+      "states": 20,
+      "edges": 24,
+      "max_depth": 10,
+      "witnesses": {}
+    },
+    {
+      "program": [
+        "WRITE_ID",
+        "ACK",
+        "WRITE_EFFECT"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 10,
+      "edges": 10,
+      "max_depth": 4,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "WRITE_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              true,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "WRITE_ID",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "ACK",
+            "before": [
+              1,
+              0,
+              true,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              2,
+              0,
+              true,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              2,
+              0,
+              true,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              true,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "ACK",
+        "WRITE_EFFECT",
+        "WRITE_ID"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 10,
+      "edges": 9,
+      "max_depth": 4,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              false,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "ACK",
+        "BEGIN",
+        "WRITE_EFFECT",
+        "WRITE_ID",
+        "COMMIT"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 13,
+      "edges": 15,
+      "max_depth": 6,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              false,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "ACK",
+        "WRITE_ID",
+        "WRITE_EFFECT"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 10,
+      "edges": 9,
+      "max_depth": 4,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              3,
+              0,
+              false,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "program": [
+        "ACK",
+        "BEGIN",
+        "WRITE_ID",
+        "WRITE_EFFECT",
+        "COMMIT"
+      ],
+      "verdict": {
+        "unique_effect": "VERIFIED_IN_MODEL",
+        "ack_after_effect": "REJECTED",
+        "recovery_after_one_crash": "REJECTED"
+      },
+      "states": 13,
+      "edges": 15,
+      "max_depth": 6,
+      "witnesses": {
+        "ack_after_effect": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          }
+        ],
+        "recovery_after_one_crash": [
+          {
+            "op": "ACK",
+            "before": [
+              0,
+              0,
+              false,
+              false,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ]
+          },
+          {
+            "op": "CRASH_RESTART",
+            "before": [
+              1,
+              0,
+              false,
+              true,
+              null,
+              false,
+              0
+            ],
+            "after": [
+              5,
+              0,
+              false,
+              true,
+              null,
+              false,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "valid": 2
+}

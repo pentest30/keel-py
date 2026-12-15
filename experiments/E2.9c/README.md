@@ -1,0 +1,2 @@
+# E2.9c pilot
+Run `python scale.py` with Python 3 and libz3.so.4. Repeated primitives, at most one forward branch, one crash, lengths 7–12. First solution only. BFS enumerates lexicographically with necessary filters; SMT uses symbolic transitions and all single crash schedules. Each SMT witness is checked by BFS. Two-second BFS cooperative budget and Z3 internal timeout (encoding extra). Single run, no memory cap, no CEGIS, no full enumeration, no new harder property. Redundant padding makes this a weak scaling test. UNKNOWN/BUDGET are not UNSAT. Original Rust unchanged.

@@ -1,0 +1,4805 @@
+{
+  "0_idem_False": {
+    "admissible": 3718,
+    "valid": 1120,
+    "laws": [
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT",
+          4,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1120,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 1120,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 1120,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1120,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 3718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 3718,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1718,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1718,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "READ",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "READ",
+          3,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 3120,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 3120,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      }
+    ]
+  },
+  "1_idem_False": {
+    "admissible": 3378,
+    "valid": 11,
+    "laws": [
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          4,
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "ACK",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 2274,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 2274,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          3,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      }
+    ]
+  },
+  "2_idem_False": {
+    "admissible": 3378,
+    "valid": 11,
+    "laws": [
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          4,
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 11,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 11,
+        "counterexample": [
+          "READ",
+          "BEGIN",
+          "WRITE_ID",
+          5,
+          "WRITE_EFFECT",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "ACK",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 2272,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 2272,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          3,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      }
+    ]
+  },
+  "1_idem_True": {
+    "admissible": 3378,
+    "valid": 785,
+    "laws": [
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "read",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "branch",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT",
+          4,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "transaction",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "co_write",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 785,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "unique",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 785,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 785,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 785,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "all_guarantees",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 785,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "read",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "branch",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "transaction",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "co_write",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 3378,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "unique",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 3378,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1459,
+        "counterexample": [
+          "READ"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "ack_after_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1459,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "WRITE_ID"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "read",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "branch",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "READ",
+          3,
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "transaction",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "co_write",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "unique",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 1263,
+        "counterexample": null,
+        "holds": true
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": true,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_effect",
+        "consequent": "terminal_ack",
+        "value": false,
+        "support": 1263,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "read",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "branch",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "READ",
+          3,
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "transaction",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "co_write",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "WRITE_EFFECT",
+          "WRITE_ID",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "effect_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "identity_before_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_ID",
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "commit_before_ack",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "BEGIN",
+          "COMMIT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "unique",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "ack_after_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": true,
+        "support": 2620,
+        "counterexample": [
+          "ACK"
+        ],
+        "holds": false
+      },
+      {
+        "antecedent": "terminal_ack",
+        "consequent": "terminal_effect",
+        "value": false,
+        "support": 2620,
+        "counterexample": [
+          "WRITE_EFFECT",
+          "ACK"
+        ],
+        "holds": false
+      }
+    ]
+  }
+}

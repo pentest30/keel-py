@@ -1,0 +1,409 @@
+[
+  {
+    "case": "baseline",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "traces": {},
+    "scenarios": 8,
+    "source_chars": 264,
+    "ir_chars": 305
+  },
+  {
+    "case": "early_read",
+    "verdict": {
+      "identity": "REJECTED",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "traces": {
+      "identity": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          0,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 264,
+    "ir_chars": 305
+  },
+  {
+    "case": "no_confirm",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "traces": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "send",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 255,
+    "ir_chars": 302
+  },
+  {
+    "case": "no_await",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "traces": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          false
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 258,
+    "ir_chars": 306
+  },
+  {
+    "case": "catch_swallow",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "traces": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 281,
+    "ir_chars": 318
+  },
+  {
+    "case": "catch_rethrow",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "traces": {},
+    "scenarios": 8,
+    "source_chars": 289,
+    "ir_chars": 327
+  },
+  {
+    "case": "branch_skip",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "traces": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "mark",
+          42,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 286,
+    "ir_chars": 324
+  },
+  {
+    "case": "branch_return",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "traces": {},
+    "scenarios": 8,
+    "source_chars": 295,
+    "ir_chars": 334
+  },
+  {
+    "case": "wrong_message",
+    "verdict": {
+      "identity": "VERIFIED_IN_MODEL",
+      "confirmation": "REJECTED"
+    },
+    "traces": {
+      "confirmation": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "commit",
+          null,
+          true
+        ],
+        [
+          "confirm",
+          42,
+          true
+        ],
+        [
+          "mark",
+          99,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 268,
+    "ir_chars": 309
+  },
+  {
+    "case": "early_commit",
+    "verdict": {
+      "identity": "REJECTED",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "traces": {
+      "identity": [
+        [
+          "begin",
+          null,
+          true
+        ],
+        [
+          "track_order",
+          null,
+          false
+        ],
+        [
+          "flush",
+          null,
+          true
+        ],
+        [
+          "track_event",
+          42,
+          false
+        ],
+        [
+          "commit",
+          null,
+          true
+        ]
+      ]
+    },
+    "scenarios": 8,
+    "source_chars": 264,
+    "ir_chars": 305
+  },
+  {
+    "case": "unknown_call",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "traces": {
+      "unknown": "wrapper.Publish"
+    },
+    "scenarios": 0,
+    "source_chars": 256,
+    "ir_chars": null
+  },
+  {
+    "case": "unsupported_loop",
+    "verdict": {
+      "identity": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "traces": {
+      "unknown": "Unexpected token Token('LBRACE', '{') at line 11, column 15.\nExpected one of: \n\t* SEMICOLON\nPrevious tokens: [Token('RPAR', ')')]\n"
+    },
+    "scenarios": 0,
+    "source_chars": 281,
+    "ir_chars": null
+  }
+]

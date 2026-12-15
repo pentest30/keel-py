@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "profile",
+    "control_flow",
+    "environment",
+    "configurations",
+    "properties",
+    "unknowns",
+    "assumptions",
+    "contracts_used",
+    "operations"
+  ],
+  "properties": {
+    "schema": {
+      "const": "aep/0.2"
+    },
+    "profile": {
+      "enum": [
+        "legacy",
+        "delivery"
+      ]
+    },
+    "control_flow": {
+      "type": "object"
+    },
+    "environment": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1
+      }
+    },
+    "configurations": {
+      "type": "object"
+    },
+    "properties": {
+      "type": "object"
+    },
+    "unknowns": {
+      "type": "array"
+    },
+    "assumptions": {
+      "type": "array"
+    },
+    "contracts_used": {
+      "type": "object"
+    },
+    "operations": {
+      "type": "array"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "crashes": 0,
+    "candidates": 3599,
+    "baseline_bfs": 3599,
+    "baseline_states": 18543,
+    "baseline_seconds": 0.022083872999246523,
+    "cegis_bfs": 1121,
+    "cegis_states": 8392,
+    "cegis_seconds": 0.009617384999728529,
+    "replay_calls": 3591,
+    "filtered": 2478,
+    "invalid_only": 0,
+    "learned": [
+      {
+        "schedule": [],
+        "filtered": 2478
+      }
+    ],
+    "winners": 1120,
+    "equal": true
+  },
+  {
+    "crashes": 1,
+    "candidates": 3599,
+    "baseline_bfs": 3599,
+    "baseline_states": 54711,
+    "baseline_seconds": 0.05133866400046827,
+    "cegis_bfs": 17,
+    "cegis_states": 364,
+    "cegis_seconds": 0.007819223999831593,
+    "replay_calls": 5574,
+    "filtered": 3582,
+    "invalid_only": 0,
+    "learned": [
+      {
+        "schedule": [
+          1
+        ],
+        "filtered": 2834
+      },
+      {
+        "schedule": [
+          2
+        ],
+        "filtered": 242
+      },
+      {
+        "schedule": [
+          3
+        ],
+        "filtered": 156
+      },
+      {
+        "schedule": [
+          4
+        ],
+        "filtered": 103
+      },
+      {
+        "schedule": [
+          5
+        ],
+        "filtered": 187
+      },
+      {
+        "schedule": [
+          6
+        ],
+        "filtered": 60
+      }
+    ],
+    "winners": 11,
+    "equal": true
+  },
+  {
+    "crashes": 2,
+    "candidates": 3599,
+    "baseline_bfs": 3599,
+    "baseline_states": 105812,
+    "baseline_seconds": 0.08458486099971196,
+    "cegis_bfs": 17,
+    "cegis_states": 638,
+    "cegis_seconds": 0.0079510579998896,
+    "replay_calls": 5574,
+    "filtered": 3582,
+    "invalid_only": 0,
+    "learned": [
+      {
+        "schedule": [
+          1
+        ],
+        "filtered": 2834
+      },
+      {
+        "schedule": [
+          2
+        ],
+        "filtered": 242
+      },
+      {
+        "schedule": [
+          3
+        ],
+        "filtered": 156
+      },
+      {
+        "schedule": [
+          4
+        ],
+        "filtered": 103
+      },
+      {
+        "schedule": [
+          5
+        ],
+        "filtered": 187
+      },
+      {
+        "schedule": [
+          6
+        ],
+        "filtered": 60
+      }
+    ],
+    "winners": 11,
+    "equal": true
+  }
+]

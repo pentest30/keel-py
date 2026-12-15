@@ -1,0 +1,58 @@
+[
+  {
+    "case": "baseline",
+    "verdict": "VERIFIED_IN_MODEL",
+    "reason": "mark sent implies accepted (only this safety property)",
+    "source_chars": 276,
+    "compact_chars": 96,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:SEND_CONFIRMED!,MARK_SENT!;unknown=[]"
+  },
+  {
+    "case": "no_confirm",
+    "verdict": "REJECTED",
+    "reason": "broker refuses; mark sent still executes",
+    "source_chars": 267,
+    "compact_chars": 86,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:SEND!,MARK_SENT!;unknown=[]"
+  },
+  {
+    "case": "no_await",
+    "verdict": "REJECTED",
+    "reason": "broker refuses; mark sent still executes",
+    "source_chars": 270,
+    "compact_chars": 95,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:SEND_CONFIRMED,MARK_SENT!;unknown=[]"
+  },
+  {
+    "case": "commit_early",
+    "verdict": "UNKNOWN",
+    "reason": "unsupported transaction shape",
+    "source_chars": 276,
+    "compact_chars": 96,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,COMMIT!,FLUSH!;Relay:SEND_CONFIRMED!,MARK_SENT!;unknown=[]"
+  },
+  {
+    "case": "unknown_wrapper",
+    "verdict": "UNKNOWN",
+    "reason": "unsupported syntax or call",
+    "source_chars": 268,
+    "compact_chars": 81,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:MARK_SENT!;unknown=[9]"
+  },
+  {
+    "case": "catch",
+    "verdict": "UNKNOWN",
+    "reason": "unsupported syntax or call",
+    "source_chars": 293,
+    "compact_chars": 81,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:MARK_SENT!;unknown=[9]"
+  },
+  {
+    "case": "identity",
+    "verdict": "UNKNOWN",
+    "reason": "identity not established",
+    "source_chars": 276,
+    "compact_chars": 96,
+    "compact": "Handle:BEGIN!,TRACK_ORDER,TRACK_EVENT,FLUSH!,COMMIT!;Relay:SEND_CONFIRMED!,MARK_SENT!;unknown=[]"
+  }
+]

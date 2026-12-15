@@ -1,0 +1,208 @@
+{
+  "T01": {
+    "groups": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "edges": [],
+    "unknown": false
+  },
+  "T02": {
+    "groups": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "write/write"
+        ]
+      ]
+    ],
+    "unknown": false
+  },
+  "T03": {
+    "groups": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "shared invariant"
+        ]
+      ]
+    ],
+    "unknown": false
+  },
+  "T04": {
+    "groups": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "atomic scope"
+        ]
+      ]
+    ],
+    "unknown": false
+  },
+  "T05": {
+    "groups": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "causal channel"
+        ]
+      ]
+    ],
+    "unknown": false
+  },
+  "T06": {
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "read/write"
+        ]
+      ],
+      [
+        "B",
+        "C",
+        [
+          "read/write"
+        ]
+      ]
+    ],
+    "unknown": false
+  },
+  "T07": {
+    "groups": [
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "unknown effect"
+        ]
+      ],
+      [
+        "A",
+        "C",
+        [
+          "unknown effect"
+        ]
+      ]
+    ],
+    "unknown": true
+  },
+  "T08": {
+    "groups": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B",
+        [
+          "write/write"
+        ]
+      ]
+    ],
+    "unknown": false,
+    "unbounded_addition": {
+      "equivalent": true,
+      "states_checked": 7
+    },
+    "bounded_prefix_counterexample": {
+      "equivalent": false,
+      "witness": {
+        "initial": 0,
+        "AB": [
+          0,
+          -1,
+          0
+        ],
+        "BA": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "negative_control": {
+    "without_invariant": {
+      "groups": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "edges": [],
+      "unknown": false
+    },
+    "with_invariant": {
+      "groups": [
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "edges": [
+        [
+          "A",
+          "B",
+          [
+            "shared invariant"
+          ]
+        ]
+      ],
+      "unknown": false
+    }
+  }
+}

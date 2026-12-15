@@ -1,0 +1,249 @@
+{
+  "stats": [
+    {
+      "length": 1,
+      "candidates": 6,
+      "pruned": 6
+    },
+    {
+      "length": 2,
+      "candidates": 36,
+      "pruned": 34,
+      "checked": 2,
+      "states": 16,
+      "edges": 14,
+      "rejected": 2
+    },
+    {
+      "length": 3,
+      "candidates": 210,
+      "pruned": 180,
+      "checked": 30,
+      "states": 234,
+      "edges": 216,
+      "rejected": 12,
+      "invalid": 18
+    },
+    {
+      "length": 4,
+      "candidates": 1080,
+      "pruned": 792,
+      "checked": 288,
+      "states": 1925,
+      "edges": 1798,
+      "rejected": 44,
+      "invalid": 244
+    },
+    {
+      "length": 5,
+      "candidates": 4320,
+      "pruned": 2400,
+      "checked": 1920,
+      "states": 11581,
+      "edges": 10801,
+      "invalid": 1740,
+      "rejected": 180
+    },
+    {
+      "length": 6,
+      "candidates": 11520,
+      "checked": 7920,
+      "states": 47494,
+      "edges": 44810,
+      "rejected": 684,
+      "invalid": 7236,
+      "pruned": 3600
+    },
+    {
+      "length": 7,
+      "candidates": 15120,
+      "checked": 15120,
+      "states": 97471,
+      "edges": 94312,
+      "rejected": 1713,
+      "invalid": 13396,
+      "valid": 11
+    }
+  ],
+  "winners": [
+    [
+      "READ",
+      "BEGIN",
+      "WRITE_ID",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      4,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      5,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      "BEGIN",
+      5,
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      6,
+      "BEGIN",
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "READ",
+      6,
+      "BEGIN",
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      "WRITE_ID",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      4,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      5,
+      "WRITE_EFFECT",
+      "WRITE_ID",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "READ",
+      5,
+      "WRITE_ID",
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ],
+    [
+      "BEGIN",
+      "WRITE_ID",
+      "READ",
+      5,
+      "WRITE_EFFECT",
+      "COMMIT",
+      "ACK"
+    ]
+  ],
+  "two_crash_checks": [
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 38,
+      "edges": 53
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 38,
+      "edges": 53
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 36,
+      "edges": 50
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 36,
+      "edges": 50
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 32,
+      "edges": 44
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 32,
+      "edges": 44
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 38,
+      "edges": 53
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 38,
+      "edges": 53
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 36,
+      "edges": 50
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 36,
+      "edges": 50
+    },
+    {
+      "valid": true,
+      "invalid": false,
+      "violations": {},
+      "states": 38,
+      "edges": 53
+    }
+  ],
+  "seconds": 0.2004054469998664
+}

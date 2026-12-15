@@ -1,0 +1,2 @@
+# E2.13 — kit de préparation
+Lire protocol.md. Aucun score expérimental n'a été produit. Le runtime courant ne dispose pas de cargo; aucun évaluateur indépendant ni exécution LLM isolée n'a été établi. Le laboratoire Python est une collection de prototypes spécialisés, pas un solveur général de ces six familles. Les cas non représentables doivent être signalés UNSUPPORTED, jamais résolus par une réponse codée à la main. Ne pas utiliser les exemples E2.11/E2.12 comme holdout.

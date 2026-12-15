@@ -1,0 +1,2 @@
+# E2.9f
+Run `python experiment.py` (stdlib only). Conservative dependency graph from declared operation signatures, transaction scopes, channels and invariant footprints. Unknown effects connect all operations. T08 distinguishes final-state commutation from independence and prefix safety. No extraction from source, runtime transaction or broker simulation, or proof of general semantic independence. The finite additive oracle is separate from the graph algorithm. All expected partitions are hand specified. No Rust changes.

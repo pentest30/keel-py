@@ -1,0 +1,56 @@
+{
+  "status": "UNKNOWN",
+  "unknowns": [
+    "external.Send"
+  ],
+  "operations": [
+    {
+      "method": "Publish",
+      "name": "external.Send",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Retry",
+      "name": "ids.Reuse",
+      "awaited": false,
+      "arg": null
+    },
+    {
+      "method": "Retry",
+      "name": "scheduler.Retry",
+      "awaited": false,
+      "arg": null
+    },
+    {
+      "method": "Consume",
+      "name": "store.CommitEffectAndId",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Consume",
+      "name": "consumer.Ack",
+      "awaited": true,
+      "arg": null
+    },
+    {
+      "method": "Configure",
+      "name": "dedup.Retention",
+      "awaited": false,
+      "arg": [
+        "const",
+        10
+      ]
+    },
+    {
+      "method": "Configure",
+      "name": "scheduler.Delay",
+      "awaited": false,
+      "arg": [
+        "const",
+        2
+      ]
+    }
+  ]
+}

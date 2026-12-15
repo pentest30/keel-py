@@ -1,0 +1,2177 @@
+{
+  "legacy": {
+    "baseline": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "early_read": {
+      "identity": "REJECTED",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "no_confirm": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "no_await": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "catch_swallow": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "catch_rethrow": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "branch_skip": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "branch_return": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "wrong_message": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "early_commit": {
+      "identity": "REJECTED",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "unknown_call": {
+      "identity": "UNKNOWN",
+      "delivery": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "unsupported_loop": {
+      "identity": "UNSUPPORTED",
+      "delivery": "UNSUPPORTED",
+      "confirmation": "UNSUPPORTED"
+    },
+    "helper": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "helper_unconfirmed": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "helper_unawaited": {
+      "identity": "UNSUPPORTED",
+      "delivery": "UNSUPPORTED",
+      "confirmation": "UNSUPPORTED"
+    },
+    "helper_recursive": {
+      "identity": "UNSUPPORTED",
+      "delivery": "UNSUPPORTED",
+      "confirmation": "UNSUPPORTED"
+    },
+    "helper_unknown": {
+      "identity": "UNKNOWN",
+      "delivery": "UNKNOWN",
+      "confirmation": "UNKNOWN"
+    },
+    "helper_catch": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "helper_return": {
+      "identity": "UNSUPPORTED",
+      "delivery": "UNSUPPORTED",
+      "confirmation": "UNSUPPORTED"
+    },
+    "noise_10": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "noise_bad_10": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "noise_100": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "noise_bad_100": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    },
+    "noise_1000": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "VERIFIED_IN_MODEL",
+      "confirmation": "VERIFIED_IN_MODEL"
+    },
+    "noise_bad_1000": {
+      "identity": "VERIFIED_IN_MODEL",
+      "delivery": "REJECTED",
+      "confirmation": "REJECTED"
+    }
+  },
+  "end_to_end": {
+    "baseline": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "VERIFIED_IN_MODEL",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "VERIFIED_IN_MODEL"
+      },
+      "scenarios": 9,
+      "steps": 77,
+      "states_distinct": 26,
+      "max_depth": 11,
+      "witnesses": {}
+    },
+    "new_id": {
+      "verdict": {
+        "stable_identity": "REJECTED",
+        "at_most_once": "REJECTED",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "VERIFIED_IN_MODEL"
+      },
+      "scenarios": 9,
+      "steps": 80,
+      "states_distinct": 27,
+      "max_depth": 12,
+      "witnesses": {
+        "stable_identity": {
+          "scenario": {
+            "first": "reject",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 3
+        },
+        "at_most_once": {
+          "scenario": {
+            "first": "lost_ack",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT_AND_ID",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [
+                  "m2"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "CONFIRM",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [
+                  "m2"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [
+                  "m2"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [
+                  "m2"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [
+                  "m2"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [
+                  "m2"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [
+                  "m2"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m2"
+                ],
+                "confirmed": [
+                  "m2"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT_AND_ID",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m2"
+                ],
+                "confirmed": [
+                  "m2"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m2"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0,
+                  "m2": 2
+                },
+                "effects": 2,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1",
+                  "m2"
+                ],
+                "marked": [
+                  "m2"
+                ],
+                "confirmed": [
+                  "m2"
+                ],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 10
+        }
+      }
+    },
+    "ack_first": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "VERIFIED_IN_MODEL",
+        "ack_after_persist": "REJECTED",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "REJECTED"
+      },
+      "scenarios": 9,
+      "steps": 76,
+      "states_distinct": 34,
+      "max_depth": 11,
+      "witnesses": {
+        "ack_after_persist": {
+          "scenario": {
+            "first": "reject",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "CONFIRM",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "ACK",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 7
+        },
+        "recovered_within_bound": {
+          "scenario": {
+            "first": "ack",
+            "crash": "before_commit"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "CONFIRM",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "CRASH",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 7
+        }
+      }
+    },
+    "expired_dedup": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "REJECTED",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "VERIFIED_IN_MODEL"
+      },
+      "scenarios": 9,
+      "steps": 80,
+      "states_distinct": 27,
+      "max_depth": 12,
+      "witnesses": {
+        "at_most_once": {
+          "scenario": {
+            "first": "lost_ack",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT_AND_ID",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            },
+            {
+              "op": "CONFIRM",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT_AND_ID",
+              "before": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 0
+                },
+                "effects": 1,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              },
+              "after": {
+                "ids": [
+                  "m1",
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {
+                  "m1": 2
+                },
+                "effects": 2,
+                "acked": [
+                  "m1"
+                ],
+                "persisted": [
+                  "m1",
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 10
+        }
+      }
+    },
+    "no_retry": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "VERIFIED_IN_MODEL",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "REJECTED"
+      },
+      "scenarios": 9,
+      "steps": 44,
+      "states_distinct": 13,
+      "max_depth": 8,
+      "witnesses": {
+        "recovered_within_bound": {
+          "scenario": {
+            "first": "reject",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 2
+        }
+      }
+    },
+    "di_unconfirmed": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "VERIFIED_IN_MODEL",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "REJECTED",
+        "recovered_within_bound": "REJECTED"
+      },
+      "scenarios": 9,
+      "steps": 47,
+      "states_distinct": 9,
+      "max_depth": 7,
+      "witnesses": {
+        "confirmed_before_mark": {
+          "scenario": {
+            "first": "reject",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [],
+                "clock": 0
+              }
+            }
+          ],
+          "witness_size": 2
+        },
+        "recovered_within_bound": {
+          "scenario": {
+            "first": "reject",
+            "crash": "none"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ADVANCE_TIME",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [],
+                "clock": 2
+              }
+            }
+          ],
+          "witness_size": 3
+        }
+      }
+    },
+    "non_atomic": {
+      "verdict": {
+        "stable_identity": "VERIFIED_IN_MODEL",
+        "at_most_once": "REJECTED",
+        "ack_after_persist": "VERIFIED_IN_MODEL",
+        "confirmed_before_mark": "VERIFIED_IN_MODEL",
+        "recovered_within_bound": "VERIFIED_IN_MODEL"
+      },
+      "scenarios": 9,
+      "steps": 90,
+      "states_distinct": 43,
+      "max_depth": 13,
+      "witnesses": {
+        "at_most_once": {
+          "scenario": {
+            "first": "ack",
+            "crash": "after_effect"
+          },
+          "steps": [
+            {
+              "op": "SEND",
+              "before": {
+                "ids": [],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "ACCEPT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              }
+            },
+            {
+              "op": "CONFIRM",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "MARK",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [
+                  "m1"
+                ],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 0,
+                "acked": [],
+                "persisted": [],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "CRASH",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            },
+            {
+              "op": "COMMIT_EFFECT",
+              "before": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 1,
+                "acked": [],
+                "persisted": [
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              },
+              "after": {
+                "ids": [
+                  "m1"
+                ],
+                "queue": [],
+                "dedup": {},
+                "effects": 2,
+                "acked": [],
+                "persisted": [
+                  "m1",
+                  "m1"
+                ],
+                "marked": [
+                  "m1"
+                ],
+                "confirmed": [
+                  "m1"
+                ],
+                "clock": 0
+              }
+            }
+          ],
+          "witness_size": 7
+        }
+      }
+    }
+  }
+}
