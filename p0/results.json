@@ -1,0 +1,10 @@
+{
+  "analytical_cases": 5,
+  "exhaustive_models": 28868,
+  "verdicts": {
+    "VERIFIED": 5570,
+    "REJECTED": 23298
+  },
+  "negative_certificate_tests": 4,
+  "budget_tests": 1
+}
